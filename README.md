@@ -1,12 +1,13 @@
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F75C7E&center=true&width=800&height=45&lines=%F0%9F%9A%80+Data+Scientist+%2F+ML+%2F+NLP+%2F+Gen+AI%3B%F0%9F%94%8D+Exploring+AI+to+solve+real-world+problems!%3B%F0%9F%8E%A8+Blending+Technology+with+Design!%3B%F0%9F%A4%A8+MLOps+%2F+CI%2FCD+%2F+Model+Monitoring+%2F+Production+ML%3B%F0%9F%93%A6+Deploying+robust+ML+pipelines+at+scale%3B%F0%9F%A7%A0+Mathematics+is+the+language+of+the+universe.%3B%F0%9F%92%A1+Code+is+like+humor.+When+you+have+to+explain+it%2C+it%E2%80%99s+bad.%3B%F0%9F%93%8A+In+God+we+trust%2C+all+others+bring+data.%3B%F0%9F%94%97+Transforming+ideas+into+scalable+solutions.">
 </h1>
-<h1 align='center'>👋 Hi there, I'm Riddhi Bansal</h1>
+<h1 align='center'> Riddhi Bansal</h1>
 
-### 🚀 AI Enthusiast | Machine Learning & Deep Learning Practitioner | Graphic Designer
+### AI & ML Undergraduate | Data Analytics | Machine Learning | Embedded Systems
+
+I'm a third-year B.Tech student in Artificial Intelligence & Machine Learning, interested in turning data into useful insights and building practical technology projects. I enjoy working across data analytics, machine learning, dashboards, and Arduino/ESP32-based embedded systems.
 
 
-I’m passionate about solving real-world problems using **AI, Machine Learning, Deep Learning, and Modern Graphic Designer**. I'm constantly learning, building, and contributing to projects that make an impact.
 
 ---
 
@@ -40,23 +41,36 @@ I’m passionate about solving real-world problems using **AI, Machine Learning,
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Adobe PS](https://img.shields.io/badge/Adobe%20Photoshop-A-001e36?logo=adobephotoshop&logoColor=fff&style=for-the-badge&colorA=001e36&colorB=31a8ff)
 
+
 ---
 
 ## 🌟 Featured Projects
 
-| 🚀 Project | 🛠 Tech Stack | 📄 Description |
-|-----------|--------------|---------------|
-| **🤖 AI-Gym-Rep-Counter** | Python , Streamlit ,OpenCV , MediaPipe Pose , NumPy ,Pandas ,Streamlit-WebRTC ,AV,CSV Logging | A real-time pose estimation workout app built with Streamlit, OpenCV, and MediaPipe. It automatically counts reps, tracks progress, and logs workout history using your webcam.
+|  Project                                                                                                          | Tech Stack                                         |  Description                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [**🚕 Uber Ride Analytics Dashboard**](https://github.com/Ritz2006/uber-powerbi-dashboard)                          | Power BI, Power Query, DAX                             | Interactive six-page dashboard analyzing Uber ride trends, vehicle performance, revenue, customer insights, and locations.          |
+| [**🛒 E-Commerce Customer Churn Prediction**](https://github.com/Ritz2006/E-Commerce-Churn-Prediction)              | Python, Pandas, NumPy, Scikit-learn, Plotly, Streamlit | Customer churn analysis and prediction using 50,000 records, feature engineering, and Logistic Regression and Random Forest models. |
+| [**📊 RetailScope 3D**](https://github.com/Ritz2006/RetailScope-3D)                                                 | Python, Pandas, Plotly, Streamlit                      | Retail sales data cleaning, exploratory data analysis, and interactive 3D visualizations.                                           |
+| [**📈 Digital Marketing Performance Analysis**](https://github.com/Ritz2006/digital-marketing-performance-analysis) | Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly     | Analysis of 200,000 marketing campaign records to understand channel performance, CTR, conversions, acquisition costs, and ROI.     |
+| [**✈️ Travel Package Conversion Analysis**](https://github.com/Ritz2006/travel-package-conversion-analysis)         | Python, Pandas, NumPy, Seaborn, Plotly, Scikit-learn   | Exploratory analysis of customer behavior and travel package conversion patterns.                                                   |
+| [**💻 NexaPC – Laptop Performance Dashboard**](https://github.com/Ritz2006/Laptop-Performance-Dashboard)            | Python, Streamlit, SQLite, Machine Learning            | Laptop monitoring dashboard tracking system performance with ML-based slowdown and thermal-risk estimates.                          |
+
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riddhi-bansal-213795310/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riddhibansal2006@gmail.com)
 
 ---
+## Currently Learning
 
-## 💡 How I'm Improving My Profile:
+- Advanced Excel & VBA
+- Deep Learning and Generative AI
+- Data Structures & Algorithms using Python
+- Embedded Systems and IoT Development
+
+## How I'm Improving My Profile:
 
 - Creating aesthetic, well-structured project **READMEs** that simplify complex ML concepts.
 - Designing custom visuals—screenshots, mockups, and GIFs—to **enhance project clarity and appeal.**
@@ -67,3 +81,5 @@ I’m passionate about solving real-world problems using **AI, Machine Learning,
 ---
 
 > 🔥 *“Learning is a lifelong journey—I'm just getting started.”*
+
+
